@@ -7,6 +7,8 @@
 
 ----
 
+[![Mastering-Modern-Cpp23](./profile/repos/Mastering-Modern-Cpp23.svg)](https://github.com/xiaoweiChen/Mastering-Modern-Cpp23)
+
 [![Mastering-C23](./profile/repos/Mastering-C23.svg)](https://github.com/xiaoweiChen/Mastering-C23)
 
 [![Cpp23-STL-Cookbook](./profile/repos/Cpp23-STL-Cookbook.svg)](https://github.com/xiaoweiChen/Cpp23-STL-Cookbook)
