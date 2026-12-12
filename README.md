@@ -7,6 +7,8 @@
 
 ----
 
+[![CXX23-The-Complete-Guide](./profile/repos/CXX23-The-Complete-Guide.svg)](https://github.com/xiaoweiChen/CXX23-The-Complete-Guide)
+
 [![Mastering-Modern-Cpp23](./profile/repos/Mastering-Modern-Cpp23.svg)](https://github.com/xiaoweiChen/Mastering-Modern-Cpp23)
 
 [![Mastering-C23](./profile/repos/Mastering-C23.svg)](https://github.com/xiaoweiChen/Mastering-C23)
